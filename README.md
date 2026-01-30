@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Hyperlocal Grocery Delivery Decision Engine
 
 ## Executive Summary
@@ -400,3 +401,6 @@ For questions, improvements, or production deployment discussions:
 ---
 
 **This is a VIABLE, SCALABLE model for hyperlocal delivery.**
+=======
+# Pepper-Tap-Revamped
+>>>>>>> 4cd7768d1d562146254329da8df09e36af2afb3d
