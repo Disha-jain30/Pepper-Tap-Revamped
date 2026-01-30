@@ -1,0 +1,31 @@
+item_id,item_name,category,avg_daily_demand,unit_price,cost_price,is_perishable,shelf_life_days,weight_kg,current_inventory,partner_availability
+MILK_001,Amul Taaza Milk 1L,Dairy,150,65,50,True,5,1.1,200,True
+BREAD_001,Britannia Bread,Bakery,120,40,28,True,3,0.4,150,True
+POTATO_001,Potato 1kg,Vegetables,80,35,25,True,7,1.0,100,True
+ONION_001,Red Onion 1kg,Vegetables,95,45,32,True,10,1.0,120,True
+RICE_001,India Gate Basmati 5kg,Staples,45,450,380,False,365,5.0,50,True
+MAGGI_001,Nestle Maggi Noodles,Instant Foods,110,140,105,False,180,0.3,85,True
+COKE_001,Coca Cola 2L,Beverages,65,90,68,False,120,2.2,80,True
+CHIPS_001,Lays Chips,Snacks,55,20,14,False,90,0.15,70,True
+DETERGENT_001,Surf Excel 1kg,Household,30,180,145,False,365,1.0,40,True
+SHAMPOO_001,Pantene Shampoo,Personal Care,25,350,260,False,730,0.4,35,True
+SUGAR_001,Sugar 1kg,Staples,40,45,43,False,365,1.0,50,True
+CHEESE_001,Amul Cheese Slice,Dairy,35,120,88,True,30,0.2,45,True
+PASTA_001,Del Monte Pasta,Packaged Foods,18,95,68,False,365,0.5,25,True
+SAUCE_001,Kissan Tomato Ketchup,Condiments,28,85,62,False,180,1.0,35,True
+YOGURT_001,Amul Lassi,Dairy,42,30,22,True,5,0.5,55,True
+TEA_001,Tata Tea Premium,Beverages,55,420,340,False,365,1.0,60,True
+BISCUIT_001,Parle-G Biscuits,Snacks,88,10,7,False,120,0.1,100,True
+OIL_001,Fortune Sunflower Oil 1L,Staples,32,180,155,False,365,0.95,40,True
+SOAP_001,Lux Soap,Personal Care,45,35,24,False,730,0.125,60,True
+FLOUR_001,Aashirvaad Atta 5kg,Staples,38,265,225,False,180,5.0,50,True
+EGGS_001,Farm Fresh Eggs (6pcs),Dairy,72,48,38,True,14,0.4,90,True
+BUTTER_001,Amul Butter 100g,Dairy,48,52,40,True,60,0.1,60,True
+NOODLES_001,Top Ramen,Instant Foods,95,12,8,False,180,0.08,120,True
+WATER_001,Bisleri 1L,Beverages,180,20,14,False,365,1.0,250,True
+CORNFLAKES_001,Kelloggs Cornflakes,Breakfast,22,280,215,False,180,0.5,30,True
+QUINOA_001,Organic Quinoa 500g,Health Foods,3,250,180,False,365,0.5,5,True
+CHIA_001,Organic Chia Seeds 200g,Health Foods,2,220,165,False,365,0.2,3,True
+IMPORTED_CHEESE_001,Imported Cheddar,Specialty Foods,4,580,450,True,45,0.3,8,True
+EXOTIC_FRUIT_001,Dragon Fruit,Fruits,6,120,85,True,3,0.4,10,True
+GOURMET_SAUCE_001,Truffle Oil,Specialty Foods,1,890,680,False,180,0.25,2,True
