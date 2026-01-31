@@ -29,3 +29,51 @@ CHIA_001,Organic Chia Seeds 200g,Health Foods,2,220,165,False,365,0.2,3,True
 IMPORTED_CHEESE_001,Imported Cheddar,Specialty Foods,4,580,450,True,45,0.3,8,True
 EXOTIC_FRUIT_001,Dragon Fruit,Fruits,6,120,85,True,3,0.4,10,True
 GOURMET_SAUCE_001,Truffle Oil,Specialty Foods,1,890,680,False,180,0.25,2,True
+SNACK_001,Protein Bar,Snacks,60,120,55,False,180,0.08,300,True
+SNACK_002,Energy Bar Mix Pack,Snacks,55,135,60,False,210,0.12,280,True
+HEALTH_001,Multivitamin Tablets,Health Foods,45,180,80,False,730,0.05,350,True
+BEVERAGE_001,Premium Green Tea Bags,Beverages,50,150,70,False,365,0.1,400,True
+SNACK_003,Roasted Almonds 100g,Snacks,65,140,65,False,180,0.1,320,True
+INSTANT_001,Ready-to-Eat Poha Mix,Instant Foods,48,110,45,False,180,0.15,250,True
+SNACK_004,Dark Chocolate Bar 100g,Snacks,70,160,75,False,270,0.1,380,True
+SNACK_005,Trail Mix Pouch,Snacks,52,130,60,False,180,0.12,290,True
+SNACK_006,Granola Bar,Snacks,58,115,50,False,210,0.09,310,True
+HEALTH_002,Omega-3 Capsules,Health Foods,38,220,110,False,730,0.06,280,True
+HEALTH_003,Vitamin C Tablets,Health Foods,42,140,65,False,730,0.05,300,True
+HEALTH_004,Protein Powder 500g,Health Foods,25,650,350,False,365,0.55,150,True
+BEVERAGE_002,Organic Herbal Tea,Beverages,45,135,65,False,365,0.09,320,True
+BEVERAGE_003,Premium Coffee Beans 250g,Beverages,32,280,150,False,365,0.28,200,True
+BEVERAGE_004,Instant Coffee Premix,Beverages,55,95,45,False,365,0.12,280,True
+INSTANT_002,Instant Upma Mix,Instant Foods,44,105,45,False,180,0.14,240,True
+INSTANT_003,Instant Idli Mix,Instant Foods,40,115,50,False,180,0.16,220,True
+INSTANT_004,Ready Soup Mix,Instant Foods,35,120,55,False,270,0.11,200,True
+PERSONAL_001,Premium Face Wash,Personal Care,30,195,110,False,730,0.15,180,True
+PERSONAL_002,Body Lotion 200ml,Personal Care,28,245,140,False,730,0.22,160,True
+PERSONAL_003,Toothpaste Premium,Personal Care,50,125,65,False,730,0.12,280,True
+PERSONAL_004,Hand Sanitizer 500ml,Personal Care,65,145,70,False,730,0.52,320,True
+HOUSEHOLD_001,Dishwash Liquid 500ml,Household,40,115,60,False,365,0.53,220,True
+HOUSEHOLD_002,Floor Cleaner 1L,Household,35,135,70,False,365,1.05,200,True
+HOUSEHOLD_003,Laundry Detergent Pods,Household,28,195,110,False,365,0.45,180,True
+STAPLES_001,Premium Basmati Rice 1kg,Staples,48,145,85,False,365,1.0,280,True
+STAPLES_002,Organic Brown Rice 1kg,Staples,22,180,110,False,365,1.0,150,True
+STAPLES_003,Whole Wheat Pasta 500g,Staples,30,105,55,False,365,0.5,200,True
+CONDIMENTS_001,Organic Honey 500g,Condiments,32,285,165,False,730,0.55,180,True
+CONDIMENTS_002,Peanut Butter 400g,Condiments,42,195,105,False,270,0.42,240,True
+CONDIMENTS_003,Jam Assorted Flavors,Condiments,35,145,75,False,270,0.38,220,True
+BAKERY_001,Multigrain Bread,Bakery,65,55,35,True,4,0.42,180,True
+BAKERY_002,Cookies Assorted,Bakery,48,85,45,False,120,0.25,260,True
+BAKERY_003,Rusks Premium,Bakery,38,75,40,False,120,0.3,220,True
+DAIRY_001,Paneer 200g,Dairy,55,95,60,True,7,0.22,180,True
+DAIRY_002,Greek Yogurt 400g,Dairy,32,135,80,True,14,0.42,150,True
+DAIRY_003,Flavored Milk 200ml,Dairy,85,35,22,True,5,0.22,280,True
+PACKAGED_001,Roasted Peanuts 200g,Packaged Foods,45,75,35,False,180,0.21,260,True
+PACKAGED_002,Dried Fruits Mix 250g,Packaged Foods,28,195,110,False,270,0.26,180,True
+PACKAGED_003,Popcorn Kernels 500g,Packaged Foods,38,85,40,False,365,0.51,240,True
+BREAKFAST_001,Oats 1kg,Breakfast,55,165,95,False,365,1.0,280,True
+BREAKFAST_002,Muesli Mix 500g,Breakfast,32,215,125,False,270,0.52,200,True
+BREAKFAST_003,Instant Porridge Mix,Breakfast,42,125,65,False,270,0.35,240,True
+SPECIALTY_001,Olive Oil 500ml,Specialty Foods,18,385,250,False,365,0.48,120,True
+SPECIALTY_002,Balsamic Vinegar 250ml,Specialty Foods,12,295,185,False,730,0.28,80,True
+SPECIALTY_003,Gourmet Pasta Sauce,Specialty Foods,15,185,105,False,270,0.38,100,True
+FROZEN_001,Frozen Peas 500g,Frozen Foods,40,65,40,True,180,0.52,200,True
+FROZEN_002,Frozen Mixed Vegetables 1kg,Frozen Foods,35,95,60,True,180,1.05,180,True

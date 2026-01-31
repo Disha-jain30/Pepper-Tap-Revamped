@@ -1544,6 +1544,7 @@ class ScenarioSimulator:
     
     def __init__(self):
         self.engine = HyperlocalDeliveryDecisionEngine()
+        self.output_formatter = DecisionOutputFormatter()
     
     def scenario_1_ideal_fast_order(self):
         """
